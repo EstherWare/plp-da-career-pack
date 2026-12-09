@@ -11,14 +11,9 @@ https://github.com/YOUR_USERNAME
 
 ### Pinned Repositories
 
-1. Healthcare Patient Analytics Capstone Project
-https://github.com/YOUR_USERNAME/healthcare-patient-analytics
-
-2. Assignment Repository 1
-https://github.com/YOUR_USERNAME/A1-repository
-
-3. Assignment Repository 2
-https://github.com/YOUR_USERNAME/A2-repository
+1. [plp-capstone-c-esther-kafuko](https://github.com/EstherWare/plp-capstone-c-esther-kafuko) — End-to-End Sub-Saharan Africa Agricultural & Climate Analytics
+2. [plp-da-a7-pesapap-growth-analytics](https://github.com/EstherWare/plp-da-a7-pesapap-growth-analytics) — Fintech SQL, KPIs, Cohort Retention & A/B Experiment
+3. [plp-da-a4-student-eda-and-board-report](https://github.com/EstherWare/plp-da-a4-student-eda-and-board-report) — Education EDA, Visual Storytelling & Looker Studio Dashboard
 
 ### LinkedIn Capstone Post
 
