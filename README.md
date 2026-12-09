@@ -9,6 +9,9 @@ This repository contains my professional career portfolio prepared as part of th
 ### GitHub Profile
 [Visit my GitHub profile](https://github.com/EstherWare)
 
+### LinkedIn Profile
+[Visit my LinkedIn profile](https://www.linkedin.com/in/esther-k-30577135a)
+
 ### Pinned Repositories
 
 1. [plp-capstone-c-esther-kafuko](https://github.com/EstherWare/plp-capstone-c-esther-kafuko) — End-to-End Sub-Saharan Africa Agricultural & Climate Analytics
