@@ -7,7 +7,7 @@ This repository contains my professional career portfolio prepared as part of th
 ## Professional Links
 
 ### GitHub Profile
-https://github.com/YOUR_USERNAME
+[Visit my GitHub profile](https://github.com/EstherWare)
 
 ### Pinned Repositories
 
