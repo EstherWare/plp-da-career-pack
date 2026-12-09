@@ -17,7 +17,7 @@ https://github.com/YOUR_USERNAME
 
 ### LinkedIn Capstone Post
 
-https://www.linkedin.com/in/YOUR-LINKEDIN-PROFILE/
+[View my PLP capstone post](https://lnkd.in/p/dajExNDS)
 
 ## Repository Contents
 
