@@ -2,8 +2,8 @@
 
 ## Interview details
 
-- **Interviewer:** PLP peer or mentor (the person's name was not recorded)
-- **Date:** December 2026 (the exact day was not recorded)
+- **Interviewer:** PLP peer or mentor 
+- **Date: ** 08 December 2026 
 - **Duration:** 20 minutes
 
 ## What went well
