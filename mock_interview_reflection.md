@@ -1,44 +1,39 @@
 # Mock Interview Reflection
 
-## Interview Details
+## Interview details
 
-Interviewer: PLP Peer / Mentor
+- **Interviewer:** PLP peer or mentor (the person's name was not recorded)
+- **Date:** December 2026 (the exact day was not recorded)
+- **Duration:** 20 minutes
 
-Date: December 2026
+## What went well
 
-Duration: 20 Minutes
+- I explained SQL concepts clearly and gave examples from my analytics work.
+- I described data-cleaning choices and why I retained records that needed review.
+- I communicated the purpose and findings of my capstone to a non-technical audience.
 
----
+## What I will improve
 
-## What Went Well
+- Keep technical answers concise before adding detail.
+- Explain statistical results with assumptions, confidence intervals and practical significance.
+- Connect each analysis more directly to a business decision and its limitations.
 
-- I explained SQL concepts clearly.
-- I answered technical questions confidently.
-- I demonstrated understanding of data-cleaning techniques.
-- I communicated my capstone project effectively.
+## Concrete practice plan
 
----
+### Week 1: SQL and data handling
 
-## Areas for Improvement
+Practice SQL joins, aggregations and window functions for 30 minutes on five days. Explain one missing-data decision aloud each day.
 
-- Provide more concise answers.
-- Improve confidence when discussing statistics.
-- Practice explaining business impact more clearly.
+### Week 2: Statistics
 
----
+Review mean versus median, confidence intervals, p-values and hypothesis testing for 30 minutes on five days. For each concept, explain one example and one limitation in under two minutes.
 
-## Improvement Plan
+### Week 3: Communication practice
 
-### Week 1
-Practice SQL interview questions for 30 minutes daily.
+Prepare two STAR stories and practise each in two minutes. Complete another 20-minute mock interview and ask the interviewer for specific feedback on clarity, evidence and business impact.
 
-### Week 2
-Review statistics concepts including mean, median, p-values and hypothesis testing.
+### Ongoing practice
 
-### Week 3
-Conduct another mock interview and request detailed feedback.
-
-### Ongoing Practice
-- Complete one data-analysis project each month.
-- Review GitHub portfolio regularly.
-- Refine storytelling using the STAR method.
+- Complete one data-analysis project each month and keep its README and results current.
+- Review the GitHub portfolio monthly.
+- Refine STAR stories whenever a project adds new, verifiable results.

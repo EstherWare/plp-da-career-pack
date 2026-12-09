@@ -1,41 +1,40 @@
 # PLP Data Analytics Career Pack
 
-## About Me
+This career pack brings together my data analytics portfolio, CV and interview preparation for the PLP Data Analytics Programme.
 
-This repository contains my professional career portfolio prepared as part of the PLP Data Analytics Programme.
+## Professional links
 
-## Professional Links
+- [GitHub profile](https://github.com/EstherWare)
+- [LinkedIn profile](https://www.linkedin.com/in/esther-k-30577135a)
+- [LinkedIn capstone post](https://lnkd.in/p/dajExNDS)
 
-### GitHub Profile
-[Visit my GitHub profile](https://github.com/EstherWare)
+## Featured repositories
 
-### LinkedIn Profile
-[Visit my LinkedIn profile](https://www.linkedin.com/in/esther-k-30577135a)
+These are my capstone and two selected assignment projects to feature on my GitHub profile:
 
-### LinkedIn Capstone Post
+1. [Healthcare Patient Analytics Capstone](https://github.com/EstherWare/plp-capstone-c-esther-kafuko) — simulated patient-visit analysis, data quality, SQL, statistical testing and stakeholder reporting.
+2. [Duka Sales and Agent Data Cleanup (A3)](https://github.com/EstherWare/plp-da-a3-duka-sales-and-agent-cleanup) — reproducible sales analysis and mobile-money transaction cleaning.
+3. [Student EDA and Board Report (A4)](https://github.com/EstherWare/plp-da-a4-student-eda-and-board-report) — student performance analysis and an executive sales report.
 
-[View my PLP capstone post](https://lnkd.in/p/dajExNDS)
+The GitHub profile's pin settings are managed separately from this repository. Pin the three repositories above to display them on the profile.
 
-### Pinned Repositories
+## Assignment repositories
 
-1. [plp-capstone-c-esther-kafuko](https://github.com/EstherWare/plp-capstone-c-esther-kafuko) — End-to-End Sub-Saharan Africa Agricultural & Climate Analytics
-2. [plp-da-a7-pesapap-growth-analytics](https://github.com/EstherWare/plp-da-a7-pesapap-growth-analytics) — Fintech SQL, KPIs, Cohort Retention & A/B Experiment
-3. [plp-da-a4-student-eda-and-board-report](https://github.com/EstherWare/plp-da-a4-student-eda-and-board-report) — Education EDA, Visual Storytelling & Looker Studio Dashboard
+- [A1 — Gikomba Stall Analysis](https://github.com/EstherWare/plp-da-a1-gikomba-stall-analysis)
+- [A2 — Rainfall Analysis and Planting Advisory](https://github.com/EstherWare/plp-da-a2-rainfall-advisory)
+- [A3 — Duka Sales and Agent Data Cleanup](https://github.com/EstherWare/plp-da-a3-duka-sales-and-agent-cleanup)
+- [A4 — Student EDA and Board Report](https://github.com/EstherWare/plp-da-a4-student-eda-and-board-report)
 
-## Repository Contents
+## Career-pack files
 
-- Updated CV
-- Interview Preparation Answers
-- Mock Interview Reflection
-- Career Readiness Materials
+- [CV](cv/Esther_Wambui_Kafuko_CV.pdf)
+- [Technical and behavioural interview preparation](interview_prep.md)
+- [Mock interview reflection](mock_interview_reflection.md)
+
+## Additional project
+
+[PesaPap Growth Analytics](https://github.com/EstherWare/plp-da-a7-pesapap-growth-analytics) — SQL, cohort retention, RFM analysis and a measured onboarding experiment.
 
 ## Skills
 
-- Python
-- SQL
-- Pandas
-- Data Visualization
-- Data Cleaning
-- Exploratory Data Analysis
-- Dashboard Development
-- Business Analytics
+Python, SQL, pandas, NumPy, SciPy, Excel, data cleaning, exploratory data analysis, statistical testing and data visualisation.
